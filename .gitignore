@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+pytest_cache/
+.vscode/
+*.exe
+*.dll
 
 # C extensions
 *.so
